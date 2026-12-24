@@ -1,8 +1,6 @@
 const API = "http://localhost:5000/api";
 import React, { useEffect, useState } from "react";
 
-const API = "http://localhost:5000/api";
-
 async function request(path, options = {}) {
   const token = localStorage.getItem("irembo_token");
   const headers = { ...options.headers };
