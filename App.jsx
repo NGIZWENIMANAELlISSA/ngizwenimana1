@@ -420,7 +420,7 @@ export default function App() {
       `}</style>
 
       <header className="top">
-        <div className="logo">🇷🇼 ERIC IREMBO</div>
+        <div className="logo">🇷🇼 NTEZIMANA ERIC</div>
 
         <nav>
           <button onClick={() => go("home")}>{words.home}</button>
@@ -736,7 +736,7 @@ export default function App() {
       )}
 
       <footer>
-        <h2>🇷🇼 ERIC IREMBO</h2>
+        <h2>🇷🇼 NGIZWENIMANA</h2>
         <p>{words.subtitle}</p>
         <div>
           <button onClick={() => go("home")}>{words.home}</button>
@@ -744,7 +744,7 @@ export default function App() {
           <button onClick={() => go("about")}>{words.about}</button>
           <button onClick={() => go("contact")}>{words.contact}</button>
         </div>
-        <p>© 2026 ERIC IREMBO. Educational project.</p>
+        <p>© 2026 NGIZWENIMANA. Educational project.</p>
       </footer>
     </div>
   );
